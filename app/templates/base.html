@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My App{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <a href="/logout">Logout</a>
+</head>
+
+<body>
+
+<header>
+    <h1>My Learning Platform</h1>
+</header>
+
+<!-- NAVIGATION (ONLY ONCE HERE) -->
+<nav class="navbar">
+    <div class="nav-left">
+        <a href="/dashboard">🏠 Dashboard</a>
+        <a href="/courses">📚 Courses</a>
+        <a href="/recommendations">🎯 Recommendations</a>
+        <a href="/profile">👤 Profile</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="/logout" class="logout">🚪 Logout</a>
+    </div>
+</nav>
+
+<!-- PAGE CONTENT WILL GO HERE -->
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
